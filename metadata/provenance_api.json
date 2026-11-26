@@ -1,0 +1,28 @@
+{
+    "nama_file": "cuaca_denpasar_openmeteo.json",
+    "sumber": "Open-Meteo Historical Weather API",
+    "url": "https://archive-api.open-meteo.com/v1/archive",
+    "metode": "Pengambilan data menggunakan Python Requests",
+    "lokasi": "Denpasar, Bali",
+    "latitude": -8.65,
+    "longitude": 115.2167,
+    "periode_data": "2025-01-01 sampai 2025-02-15",
+    "parameter": {
+        "daily": [
+            "temperature_2m_mean",
+            "precipitation_sum",
+            "wind_speed_10m_max"
+        ],
+        "timezone": "Asia/Makassar"
+    },
+    "tanggal_akses": "2026-11-25",
+    "status_code": 200,
+    "jumlah_baris": 46,
+    "ukuran_file_byte": 1690,
+    "md5": "f5e2c8906742ad706e52189eeb67e837",
+    "lisensi": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "atribusi": "Data cuaca dari Open-Meteo",
+    "waktu_akses": "2026-11-25 16:08:33",
+    "nama_pengumpul": "I Putu Gede Galih Mahesa Putra",
+    "NIM": "2501010135"
+}

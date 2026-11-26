@@ -1,0 +1,10 @@
+﻿Aspek,Status (Ya/Tidak/NA),Bukti / Catatan
+Sumber data dan URL dicantumkan,Ya,Sumber BPS Provinsi Bali dan URL dicantumkan dalam provenance.
+Lisensi data diperiksa dan dicatat,Ya,"Lisensi BPS, Open-Meteo, dan ketentuan penggunaan website Dinas Pariwisata Denpasar telah diperiksa dan dicatat. Ketentuan khusus scraping Denpasar belum dapat dipastikan."
+robots.txt / Terms of Service diperiksa,Belum,"Ketentuan penggunaan situs BPS diperiksa. robots.txt tidak relevan karena data diperoleh melalui unduhan CSV langsung, bukan web scraping."
+Kolom PII diidentifikasi,Ya,Tidak ditemukan PII langsung pada empat kolom dataset.
+"PII dihapus, di-mask, atau di-pseudonimisasi",NA,NA karena dataset tidak mengandung PII sehingga tidak memerlukan masking atau pseudonimisasi.
+Prinsip minimalisasi data diterapkan,Ya,Hanya menggunakan data jumlah kunjungan berdasarkan tahun dan bulan.
+Potensi bias sampel dianalisis,Ya,"Data hanya mencakup wisatawan domestik di Bali, bukan seluruh wisatawan."
+Tujuan penggunaan data dinyatakan eksplisit,Ya,Data digunakan untuk menganalisis perkembangan kunjungan wisatawan domestik ke Bali.
+Rencana retensi dan penghapusan data ada,Ya,Data disimpan selama pengerjaan dan penilaian tugas. Salinan kerja dapat dihapus setelah tidak diperlukan.

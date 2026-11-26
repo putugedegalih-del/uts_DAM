@@ -1,0 +1,16 @@
+{
+    "nama_file": "destinasi_denpasar.csv",
+    "sumber": "Dinas Pariwisata Kota Denpasar",
+    "url": "https://denpasartourism.com/id",
+    "metode": "Web scraping menggunakan Python Requests dan BeautifulSoup",
+    "tanggal_akses": "2026-11-25",
+    "waktu_akses": "16:18:50",
+    "jumlah_data": 9,
+    "ukuran_file_byte": 742,
+    "md5": "24a146cbb4aa2281873de6dcbdd58cec",
+    "robots_txt": "Diperiksa; halaman /id tidak diblokir",
+    "ketentuan_penggunaan": "Ketentuan khusus scraping belum dapat dipastikan",
+    "jeda_request_detik": 2,
+    "nama_pengumpul": "I Putu Gede Galih Mahesa Putra",
+    "NIM": "2501010135"
+}
